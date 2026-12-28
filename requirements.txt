@@ -1,0 +1,6 @@
+tensorflow>=2.16      # includes Keras 3
+gensim>=4.3           # only needed to read the AraVec files
+numpy
+scikit-learn
+matplotlib
+gradio>=4.44          # only needed for the web demo (python demo.py --cli works without it)
